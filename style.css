@@ -1,0 +1,90 @@
+/* General Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #d8f5d1; color: #333; line-height: 1.6; } /* Matching green background */
+a { text-decoration: none; color: inherit; }
+
+/* Navigation */
+nav { background: rgba(255, 255, 255, 0.8); color: #002e5b; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.logo { font-size: 1.3rem; font-weight: bold; color: #002e5b; }
+.nav-links { list-style: none; display: flex; font-size: 0.9rem; }
+.nav-links li { margin-left: 15px; }
+.nav-links a:hover { color: #ffcc00; transition: 0.3s; }
+.btn-nav { background: #ffcc00; color: #002e5b !important; padding: 3px 10px; border-radius: 3px; font-weight: bold; }
+
+/* **************************************************** */
+/* Updated Pictures Styling (Side-by-Side) */
+.top-pictures-container {
+    display: flex; /* Makes them side-by-side */
+    justify-content: space-between; /* Pushes one left, one right */
+    gap: 20px; /* Space between them */
+    padding: 20px 5%; /* Padding for the section */
+    background-color: white; /* Content background */
+    margin: 20px 0; /* Space outside */
+}
+
+.header-picture {
+    flex: 1; /* Each picture takes up equal width */
+    height: 150px; /* Fixed height for consistency */
+    overflow: hidden; /* Crops image if needed */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.header-picture img {
+    width: 100%; /* Makes image fill container */
+    height: 100%; /* Makes image fill container */
+    object-fit: cover; /* Maintains aspect ratio without stretching */
+}
+/* **************************************************** */
+
+/* Hero Section */
+.hero { text-align: left; padding: 30px 5%; background-color: white; }
+.hero h1 { font-size: 2rem; color: #002e5b; margin-bottom: 5px; }
+.hero p { font-size: 1rem; color: #666; margin-bottom: 15px; }
+.hero a.btn { color: #2ecc71; text-decoration: underline; font-weight: bold; font-size: 0.9rem; }
+
+/* Main Content */
+.main-content { padding: 40px 5%; text-align: center; background: white; margin-top: 20px; }
+.main-content h2 { color: #002e5b; margin-bottom: 15px; }
+.main-content p { color: #666; max-width: 800px; margin: 0 auto; font-size: 0.95rem; }
+
+/* Forms */
+.form-container { max-width: 400px; margin: 40px auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.form-container h2 { text-align: center; color: #002e5b; margin-bottom: 15px; }
+input, select, textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ddd; border-radius: 4px; font-size: 0.9rem; }
+input:focus { border-color: #002e5b; outline: none; }
+.toggle-para { margin-top: 10px; text-align: center; font-size: 0.85rem; }
+.toggle-para a { color: #002e5b; font-weight: bold; }
+
+/* Buttons */
+.btn { background: #002e5b; color: white; padding: 8px 20px; border-radius: 4px; font-weight: bold; display: inline-block; border: none; cursor: pointer; transition: 0.3s; font-size: 0.9rem; }
+.btn:hover { background: #001a35; }
+
+/* Footer */
+footer { background: white; color: #002e5b; text-align: left; padding: 15px 5%; margin-top: 30px; font-size: 0.85rem; }
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 2000;
+}
+.whatsapp-float:hover {
+    background-color: #1ebe57;
+}
+
+/* Contact Page Specifics */
+.contact-methods { text-align: center; margin-bottom: 15px; }
+.whatsapp-btn { color: #25D366; font-size: 18px; font-weight: bold; display: inline-block; margin-bottom: 8px; }
+.contact-methods p { font-size: 0.9rem; color: #002e5b; }
